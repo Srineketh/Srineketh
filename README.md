@@ -1,5 +1,5 @@
 <h1 align="center">Hello I'm Srineketh</h1>
-<h3 align="center">I'm a passionate Software Engineer with experience in backend development, AI & data Science</h3>
+<h3 align="center">I'm a passionate Software Engineer with experience in Backend Development, AI & Data Science</h3>
 
 - 📫 How to reach me **pvprps@gmail.com**
 
